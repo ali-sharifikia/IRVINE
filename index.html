@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choropleth Map</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+    <header>
+        <div class="header">
+            <div class="lab_icons">
+                <img src="/assets/western logo.jpg" class="western_logo" alt="logo"/>
+                <div style="padding: 0px 10px; height: 100%; justify-content: center; align-items: center; display: flex;">
+                    <p style="color: #FFFFFF; justify-content: center; align-items: center; margin: 0px;">IRVINE : Interactive Visualization for Spontaneous Reporting Systems Databases Missing Values</p>
+                </div>
+            </div>
+            <div class="lab_info">
+                <img src="/assets/insight lab.jpg" class="insight_logo" alt="logo"/>
+            </div>
+        </div>
+    </header>
+    <div class="mode-selector-container">
+        <div class="openFDA-tab active">OpenFDA</div>
+        <div class="CanVig-tab">Canada Vigilance</div>
+        <div class="compMode-tab">Comparitive Mode</div>
+    </div>
+    <div id="content-container" class="flex body-container active">
+        <div class="flex flex-dir-column side-menu">
+            <div id="box-container" class="side-bar"></div>
+            <hr style="margin: 5px 0px; width: 100%;">
+            <div class="country-radio-filter-container">
+                <div style="display: flex; align-items: center;">
+                    <input name="country-filter" style="width: 20px; height: 20px; cursor: pointer;" type="radio" id="country-missing-percentage" checked>
+                    <label style="cursor: pointer;" for="country-missing-percentage">Missing Percentage</label><br>
+                </div>
+                <div style="display: flex; align-items: center;">
+                    <input name="country-filter" style="width: 20px; height: 20px; cursor: pointer;" type="radio" id="country-total-data">
+                    <label style="cursor: pointer;" for="country-total-data">Total Data</label><br>
+                </div>
+            </div>
+            <hr style="margin: 5px 0px; width: 100%;">
+            <div class="checkbox-container">
+                <div class="checkbox-wrapper-14">
+                    <input id="select-all-checkbox" type="checkbox" class="switch" >
+                    <label for="select-all-checkbox">Select all</label>
+                </div>
+            </div>
+            <div>
+                <a href="/analysis">
+                    <button class="continue-button-deactive" id="continue-button" disabled>Continue</button>
+                </a>
+            </div>
+        </div>
+        <div id="map-container">
+            <svg></svg>
+        </div>
+    </div>
+    <div id="Canada-vigilance-container" class="flex body-container Canada-Container">
+        <div>
+            <p>All Canada Vigilance data are reported from Canada</p>
+        </div>
+        <div id="continue-canada-btn" class="continue-canada-btn">
+            Continue to Detailed Exploration
+        </div>
+    </div>
+    <div id="Compare-datasets-container" class="flex body-container CompareDS-Container">
+        <a href="/compare">
+            <div id="continue-compare-btn" class="continue-compare-btn">
+                Continue to Comparing the Databases
+            </div>
+        </a>
+    </div>
+</body>
+<script src="/js/script.js" defer></script>
+</html>

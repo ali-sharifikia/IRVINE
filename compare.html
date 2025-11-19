@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compare Databases</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+    <div class="compare-filter-wrapper">
+        <div class="main-compare-filter-container flex">
+            <div class="checkbox-container compare-filter-container">
+                <div class="checkbox-wrapper-14">
+                    <input id="toggleQualification" type="checkbox" class="switch">
+                    <label for="toggleQualification" style="font-size: 0.65vw;">Source Qualification</label>
+                </div>
+            </div>
+            <div class="checkbox-container compare-filter-container" >
+                <div class="checkbox-wrapper-14">
+                    <input id="toggleReportType" type="checkbox" class="switch">
+                    <label for="toggleReportType" style="font-size: 0.65vw;">Report Type</label>
+                </div>
+            </div>
+            <div class="compare-filter-container">
+                <p>Zoom : </p>
+                <input type="range" min="1" max="100" value="50" class="slider" id="zoomslider">
+            </div>
+        </div>
+        <div class="temporal-filter-container">
+            <div style="padding-left: 10px;">
+                <input id="threshold-input" type="text" value="2" style="width:30px" />
+                <label for="threshold-input">Missing% threshold</label>
+            </div>
+            <div class="flex filter-btn-wrapper" style="flex-direction: row; align-items: center; padding-left: 10px;">
+                <label class="label" for="SDate" style="width: 100px;">Start Year</label>
+                <input class="date-input" type="text" id="start-year" name="SDate"><br><br>
+            </div>
+            <div class="flex filter-btn-wrapper" style="flex-direction: row; align-items: center; padding-left: 10px;">
+                <label class="label" for="EDate" style="width: 100px;">End Year</label>
+                <input class="date-input" type="text" id="end-year" name="EDate"><br><br>
+            </div>
+            <div class="SourceQ-breakdown-btn" style="margin-top: 0px; margin-left: 10px;  font-size: 14px; padding-left: 15px !important; padding-right: 15px !important;">
+                Activate Magic Lens
+            </div>
+            <button id="back-to-yearly" style="display:none; margin-top:0px; margin-bottom: 0px;margin-left: 10px;">← Back to yearly</button>
+        </div>
+        <div class="temporal-compare-btn" id="temp-comp-btn">
+            To Temporal Comparison
+        </div>
+    </div>
+    <div class="compare-page-wrapper">
+        <div class="main-analysis-wrapper">
+            <div class="view-wrapper">
+                <div class="openFDA-view">
+                    <div class="section-title-container">OpenFDA View</div>
+                </div>
+                <div class="canadaVig-view">
+                    <div class="section-title-container">Canada Vigilance View</div>
+                </div>
+            </div>
+            <div class="detail-wrapper">
+                <div class="detail-wrapper-colps-btn">
+                    <img src="/assets/arrow.png" alt="">
+                </div>
+                <div class="openFDA-detail"></div>
+                <div class="canadavig-detail"></div>
+            </div>
+        </div>
+        <div class="Temporal-compare-container">
+            <div class="openFDA-temp-compare">
+                <div class="section-title-container">OpenFDA Temporal Analysis</div>
+                <div class="flex">
+                    <div class="openFDA-temp-wrapper">
+
+                    </div>
+                    <div class="openFDA-SQbreakdown-container">
+
+                    </div>
+                </div>
+            </div>
+            <div class="canadaVig-temp-compare">
+                <div class="section-title-container">Canada Vigilance Temporal Analysis</div>
+                <div class="flex">
+                    <div class="canadaVig-temp-wrapper">
+
+                    </div>
+                    <div class="canadaVig-SQbreakdown-container">
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="/js/compare.js" defer></script>
+</html>

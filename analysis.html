@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Missing Rate Analysis</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+    <header>
+        <div class="header">
+            <div class="lab_icons">
+                <img src="/assets/western logo.jpg" class="western_logo" alt="logo"/>
+                <div style="padding: 0px 10px; height: 100%; justify-content: center; align-items: center; display: flex;">
+                    <p style="color: #FFFFFF; justify-content: center; align-items: center; margin: 0px;">IRVINE : Interactive Visualization for Spontaneous Reporting Systems Databases Missing Values</p>
+                </div>
+            </div>
+            <div class="lab_info">
+                <img src="/assets/insight lab.jpg" class="insight_logo" alt="logo"/>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="page-container">
+            <div class="left-container">
+                <div class="section-title-container">Country Filter</div>
+                <div id="chart" class="geoinfo-container"></div>
+            </div>
+            <div class="right-container">
+                <div class="upper-container">
+                    <div class="radial-container">
+                        <div class="section-title-container">Main View</div>
+                        <div id="tooltip" style="display: none; position: absolute; background-color: #333; color: #fff; padding: 5px; border-radius: 3px; font-size: 12px;"></div>
+                        <svg id="radial-bar-chart" width="100%" height="60vh"></svg>
+                        <div class="col-exp-btns left-container-colps-btn">
+                            <img src="/assets/arrow.png" alt="">
+                        </div>
+                        <div class="col-exp-btns lower-container-colps-btn">
+                            <img src="/assets/arrow.png" alt="">
+                        </div>
+                        <div class="main-viz-container">
+                            <div class="checkbox-container">
+                                <div class="checkbox-wrapper-14">
+                                    <input id="toggleQualification" type="checkbox" class="switch">
+                                    <label for="toggleQualification" style="font-size: 0.65vw;">Source Qualification</label>
+                                </div>
+                            </div>
+                            <div class="checkbox-container">
+                                <div class="checkbox-wrapper-14">
+                                    <input id="toggleReportType" type="checkbox" class="switch">
+                                    <label for="toggleReportType" style="font-size: 0.65vw;">Report Type</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="display: flex; flex-direction: column;">
+                        <div class="section-title-container">Detail View</div>
+                        <div class="detail-container">
+            
+                        </div>
+                    </div>
+                    <div class="filters-container">
+                        <div class="section-title-container">Control Module</div>
+                        <div class="expnd-btn-container">
+                            <div class="expnd-sidebar">Compare Sidebar</div>
+                        </div>
+                        <hr>
+                        <div id="detail-filters-container">
+                            <p class="filter-title">Detail View</p>
+                            <div class="detail-filters">
+                                <div style="display: flex; align-items: center; padding: 10px 0px;">
+                                    <input type="checkbox" id="serious-filter" style="width: 20px; height: 20px; cursor: pointer;" checked>
+                                    <label for="serious-filter" style="font-size: 0.70vw; cursor: pointer;"> Seriousness</label><br>
+                                </div>
+                                <div style="display: flex; align-items: center; padding: 10px 0px;">
+                                    <input type="checkbox" id="age-filter" style="width: 20px; height: 20px; cursor: pointer;" checked>
+                                    <label for="age-filter" style="font-size: 0.70vw; cursor: pointer;"> Patient Age Distribution</label><br>
+                                </div>
+                                <div style="display: flex; align-items: center; padding: 10px 0px;">
+                                    <input type="checkbox" id="sex-filter" style="width: 20px; height: 20px; cursor: pointer;" checked>
+                                    <label for="sex-filter" style="font-size: 0.70vw; cursor: pointer;"> Patient Sex Distribution</label><br>
+                                </div>
+                                <div class="radial-detail-filter">
+                                    <input type="checkbox" id="reportt-filter" style="width: 20px; height: 20px; cursor: pointer;" checked>
+                                    <label for="reportt-filter" style="font-size: 0.70vw; cursor: pointer;"> Report Type Distribution</label><br> 
+                                </div>
+                                <div class="radial-detail-filter">
+                                    <input type="checkbox" id="sq-filter" style="width: 20px; height: 20px; cursor: pointer;" checked>
+                                    <label for="sq-filter" style="font-size: 0.55vw; cursor: pointer;"> Source Qualification Distribution</label><br> 
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lower-container">
+                    <div class="section-title-container" style="justify-content: space-between !important;">
+                        <p id="date-range-text" style="margin: 0px;"></p>
+                        Missing Rate Through Time
+                        <div style="width:15vw;;"></div>
+                    </div>
+                    <div style="display: flex; height: 100%; overflow: hidden;">
+                        <div class="time-filter-container">
+                            <button id="back-to-yearly" style="display:none; margin-top:6px;">← Back to yearly</button>
+                            <div>
+                                <input id="threshold-input" type="text" value="5" style="width:30px" />
+                                <label for="threshold-input">Missing% threshold</label>
+                            </div>
+                            <div class="Date-filter-container">
+                                <hr style="width: 100%;">
+                                <div id="FilterStart-container">
+                                    <div class="flex filter-btn-wrapper">
+                                        <label class="label" for="SDate">Start Year</label>
+                                        <input class="date-input" type="text" id="start-year" name="SDate"><br><br>
+                                    </div>
+                                    <div class="flex filter-btn-wrapper">
+                                        <label class="label" for="EDate">End Year</label>
+                                        <input class="date-input" type="text" id="end-year" name="EDate"><br><br>
+                                    </div>
+                                </div>
+                                <button class="update-btn" onclick="refreshLineChart()">Update Chart</button>
+                            </div>
+                            <div class="SourceQ-breakdown-btn">
+                                Activate Magic Lens
+                            </div>
+                        </div>
+                        <div id="line-chart-container" class="line-chart">
+                            <div class="line-wrapper">
+                                <svg id="line-chart" width="100%" height="100%"></svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="compare-overlay">
+            <div class="compare-whitebox">
+                <div style="display: flex;justify-content: end;padding: 10px;">
+                    <div class="close-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="20" height="20" viewBox="0 0 30 30">
+                            <path d="M 7 4 C 6.744125 4 6.4879687 4.0974687 6.2929688 4.2929688 L 4.2929688 6.2929688 C 3.9019687 6.6839688 3.9019687 7.3170313 4.2929688 7.7070312 L 11.585938 15 L 4.2929688 22.292969 C 3.9019687 22.683969 3.9019687 23.317031 4.2929688 23.707031 L 6.2929688 25.707031 C 6.6839688 26.098031 7.3170313 26.098031 7.7070312 25.707031 L 15 18.414062 L 22.292969 25.707031 C 22.682969 26.098031 23.317031 26.098031 23.707031 25.707031 L 25.707031 23.707031 C 26.098031 23.316031 26.098031 22.682969 25.707031 22.292969 L 18.414062 15 L 25.707031 7.7070312 C 26.098031 7.3170312 26.098031 6.6829688 25.707031 6.2929688 L 23.707031 4.2929688 C 23.316031 3.9019687 22.682969 3.9019687 22.292969 4.2929688 L 15 11.585938 L 7.7070312 4.2929688 C 7.5115312 4.0974687 7.255875 4 7 4 z"></path>
+                        </svg>
+                    </div>
+                </div>
+                <div class="compare-container">
+
+                </div>
+            </div>
+        </div>
+        <div class="compare-sidebar">
+            <div class="expnd-btn-container">
+                <div class="colps-sidebar">Collapse Sidebar</div>
+            </div>
+            <div class="compare-menu">
+                <div style="display: flex;justify-content: center;align-items: center;">
+                    <p style="border-bottom: 1px solid black; padding: 5px;"><b>List of Items to Compare</b></p>
+                </div>
+            </div>
+            <div class="opn-compare-view-container">
+                <div class="opn-compare-view">Compare</div>
+            </div>
+        </div>
+    </main>
+    <script src="/js/main.js"></script>
+</body>
+</html>

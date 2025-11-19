@@ -1,0 +1,5434 @@
+{
+  "features": [
+    "Sex",
+    "Weight",
+    "Age",
+    "Treatment Duration",
+    "Drug Indication",
+    "Dosage",
+    "Total",
+    "Drug Route"
+  ],
+  "filters": [
+    "all",
+    "male",
+    "female",
+    "serious",
+    "unserious",
+    "psq_physician",
+    "psq_pharmacist",
+    "psq_ohp",
+    "psq_lawyer",
+    "psq_consumer",
+    "rt_spontaneous",
+    "rt_study",
+    "rt_other",
+    "rt_unknown"
+  ],
+  "datasets": {
+    "fda": {
+      "all": {
+        "Sex": 9.44996092931064,
+        "Weight": 70.46656120757018,
+        "Age": 34.21315443404677,
+        "Treatment Duration": 96.8696790089077,
+        "Drug Indication": 36.410594369823556,
+        "Dosage": 57.92138119506436,
+        "Drug Route": 39.50053040288199,
+        "Total": 57.46810447429677
+      },
+      "rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "psq_physician": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "psq_physician+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "psq_physician+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "psq_physician+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "psq_physician+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "psq_pharmacist": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "psq_pharmacist+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "psq_pharmacist+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "psq_pharmacist+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "psq_pharmacist+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "psq_ohp": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "psq_ohp+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "psq_ohp+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "psq_ohp+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "psq_ohp+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "psq_lawyer": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "psq_lawyer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "psq_lawyer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "psq_lawyer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "psq_lawyer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "psq_consumer": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "psq_consumer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "psq_consumer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "psq_consumer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "psq_consumer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious": {
+        "Sex": 9.181556085736279,
+        "Weight": 70.47185553159649,
+        "Age": 28.9001353076456,
+        "Treatment Duration": 96.43074683662162,
+        "Drug Indication": 36.678557543528214,
+        "Dosage": 55.94060531883969,
+        "Drug Route": 38.3359950986559,
+        "Total": 56.97152436366356
+      },
+      "serious+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+psq_physician": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+psq_physician+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+psq_physician+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+psq_physician+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+psq_physician+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+psq_pharmacist": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+psq_pharmacist+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+psq_pharmacist+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+psq_pharmacist+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+psq_pharmacist+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+psq_ohp": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+psq_ohp+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+psq_ohp+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+psq_ohp+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+psq_ohp+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+psq_lawyer": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+psq_lawyer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+psq_lawyer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+psq_lawyer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+psq_lawyer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+psq_consumer": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+psq_consumer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+psq_consumer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+psq_consumer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+psq_consumer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious": {
+        "Sex": 10.505339148744172,
+        "Weight": 70.44574372086028,
+        "Age": 55.104151000150395,
+        "Treatment Duration": 99.01415738062414,
+        "Drug Indication": 35.1014143490626,
+        "Dosage": 67.59880129315883,
+        "Drug Route": 45.190067262316084,
+        "Total": 59.856651717103944
+      },
+      "unserious+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_physician": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_physician+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_physician+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_physician+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_physician+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_pharmacist": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_pharmacist+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_pharmacist+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_pharmacist+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_pharmacist+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_ohp": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_ohp+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_ohp+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_ohp+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_ohp+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_lawyer": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_lawyer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_lawyer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_lawyer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_lawyer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_consumer": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_consumer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_consumer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_consumer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_consumer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male": {
+        "Sex": 0.0,
+        "Weight": 67.34165083457728,
+        "Age": 27.36209119283485,
+        "Treatment Duration": 96.81472244362739,
+        "Drug Indication": 35.26405779960404,
+        "Dosage": 56.204715501504126,
+        "Drug Route": 38.42960172781734,
+        "Total": 56.933124089306624
+      },
+      "male+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_physician": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_physician+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_physician+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_physician+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_physician+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_pharmacist": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_pharmacist+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_pharmacist+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_pharmacist+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_pharmacist+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_ohp": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_ohp+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_ohp+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_ohp+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_ohp+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_lawyer": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_lawyer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_lawyer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_lawyer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_lawyer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_consumer": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_consumer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_consumer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_consumer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_consumer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious": {
+        "Sex": 0.0,
+        "Weight": 67.40657517020301,
+        "Age": 22.204470373596244,
+        "Treatment Duration": 96.431501508628,
+        "Drug Indication": 35.420551242499236,
+        "Dosage": 54.470322782354515,
+        "Drug Route": 37.458197255464775,
+        "Total": 56.506775729562484
+      },
+      "male+serious+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_physician": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_physician+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_physician+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_physician+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_physician+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_pharmacist": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_pharmacist+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_pharmacist+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_pharmacist+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_pharmacist+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_ohp": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_ohp+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_ohp+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_ohp+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_ohp+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_lawyer": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_lawyer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_lawyer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_lawyer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_lawyer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_consumer": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_consumer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_consumer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_consumer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_consumer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious": {
+        "Sex": 0.0,
+        "Weight": 67.04009575104728,
+        "Age": 51.31777378815081,
+        "Treatment Duration": 99.04228065949947,
+        "Drug Indication": 34.35440432659674,
+        "Dosage": 66.28626480698912,
+        "Drug Route": 44.07610956624554,
+        "Total": 59.372200927980636
+      },
+      "male+unserious+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_physician": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_physician+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_physician+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_physician+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_physician+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_pharmacist": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_pharmacist+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_pharmacist+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_pharmacist+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_pharmacist+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_ohp": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_ohp+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_ohp+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_ohp+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_ohp+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_lawyer": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_lawyer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_lawyer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_lawyer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_lawyer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_consumer": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_consumer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_consumer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_consumer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_consumer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female": {
+        "Sex": 0.0,
+        "Weight": 67.83020405434206,
+        "Age": 29.177305379462513,
+        "Treatment Duration": 97.088891308347,
+        "Drug Indication": 37.714513119511636,
+        "Dosage": 59.44733736548543,
+        "Drug Route": 40.77360504682277,
+        "Total": 57.90057574250305
+      },
+      "female+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_physician": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_physician+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_physician+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_physician+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_physician+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_pharmacist": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_pharmacist+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_pharmacist+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_pharmacist+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_pharmacist+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_ohp": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_ohp+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_ohp+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_ohp+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_ohp+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_lawyer": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_lawyer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_lawyer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_lawyer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_lawyer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_consumer": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_consumer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_consumer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_consumer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_consumer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious": {
+        "Sex": 0.0,
+        "Weight": 68.00759687086395,
+        "Age": 23.307651749109574,
+        "Treatment Duration": 96.63753593632501,
+        "Drug Indication": 38.06774751579032,
+        "Dosage": 57.35329159716656,
+        "Drug Route": 39.41653952918386,
+        "Total": 57.37519213832007
+      },
+      "female+serious+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_physician": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_physician+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_physician+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_physician+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_physician+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_pharmacist": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_pharmacist+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_pharmacist+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_pharmacist+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_pharmacist+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_ohp": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_ohp+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_ohp+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_ohp+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_ohp+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_lawyer": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_lawyer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_lawyer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_lawyer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_lawyer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_consumer": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_consumer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_consumer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_consumer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_consumer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious": {
+        "Sex": 0.0,
+        "Weight": 67.21314543446934,
+        "Age": 49.59481968072165,
+        "Treatment Duration": 98.9980038613829,
+        "Drug Indication": 36.220426061062206,
+        "Dosage": 68.30459111881933,
+        "Drug Route": 46.5136293726889,
+        "Total": 60.09303168026825
+      },
+      "female+unserious+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_physician": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_physician+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_physician+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_physician+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_physician+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_pharmacist": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_pharmacist+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_pharmacist+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_pharmacist+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_pharmacist+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_ohp": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_ohp+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_ohp+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_ohp+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_ohp+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_lawyer": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_lawyer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_lawyer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_lawyer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_lawyer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_consumer": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_consumer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_consumer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_consumer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_consumer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      }
+    },
+    "canada": {
+      "all": {
+        "Sex": 6.893367374653702,
+        "Weight": 72.41023412461296,
+        "Age": 20.37590309087946,
+        "Treatment Duration": 92.80928006381706,
+        "Drug Indication": 54.46918832679652,
+        "Dosage": 63.80309778634581,
+        "Drug Route": 48.515588645881806,
+        "Total": 42.038139799185025
+      },
+      "rt_spontaneous": {
+        "Sex": 9.116624909076215,
+        "Weight": 70.39521538834559,
+        "Age": 22.549098844257657,
+        "Treatment Duration": 93.31872406958277,
+        "Drug Indication": 64.24341659792925,
+        "Dosage": 70.0099720536275,
+        "Drug Route": 55.395373459563935,
+        "Total": 43.428235105554194
+      },
+      "rt_study": {
+        "Sex": 0.956506045840101,
+        "Weight": 75.401552066414,
+        "Age": 15.213860314022739,
+        "Treatment Duration": 92.15529020376641,
+        "Drug Indication": 43.904829798609875,
+        "Dosage": 56.68478583734331,
+        "Drug Route": 41.151309926929244,
+        "Total": 40.59402744148507
+      },
+      "rt_other": {
+        "Sex": 17.827868852459016,
+        "Weight": 89.34426229508196,
+        "Age": 23.360655737704917,
+        "Treatment Duration": 94.25915800984144,
+        "Drug Indication": 10.333515582285402,
+        "Dosage": 50.847457627118644,
+        "Drug Route": 14.980863860032805,
+        "Total": 31.386669470142976
+      },
+      "rt_unknown": {
+        "Sex": 14.285714285714286,
+        "Weight": 85.71428571428571,
+        "Age": 57.142857142857146,
+        "Treatment Duration": 92.85714285714286,
+        "Drug Indication": 9.523809523809524,
+        "Dosage": 35.714285714285715,
+        "Drug Route": 9.523809523809524,
+        "Total": 28.07017543859649
+      },
+      "psq_physician": {
+        "Sex": 14.997931319817956,
+        "Weight": 81.77492759619363,
+        "Age": 35.105502689284236,
+        "Treatment Duration": 91.4308253623903,
+        "Drug Indication": 47.98343358643132,
+        "Dosage": 64.4364461098511,
+        "Drug Route": 47.978503106202545,
+        "Total": 38.90903082201767
+      },
+      "psq_physician+rt_spontaneous": {
+        "Sex": 16.18457300275482,
+        "Weight": 83.44811753902663,
+        "Age": 37.16712580348944,
+        "Treatment Duration": 93.56106006125982,
+        "Drug Indication": 53.196164602477026,
+        "Dosage": 68.28472499667066,
+        "Drug Route": 49.700359568517776,
+        "Total": 39.62396766824811
+      },
+      "psq_physician+rt_study": {
+        "Sex": 2.0642201834862384,
+        "Weight": 64.44954128440367,
+        "Age": 14.44954128440367,
+        "Treatment Duration": 85.11383537653239,
+        "Drug Indication": 33.35279237205682,
+        "Dosage": 53.55127456703639,
+        "Drug Route": 43.43257443082312,
+        "Total": 36.56186162181366
+      },
+      "psq_physician+rt_other": {
+        "Sex": 24.390243902439025,
+        "Weight": 87.8048780487805,
+        "Age": 34.146341463414636,
+        "Treatment Duration": 95.16129032258064,
+        "Drug Indication": 23.387096774193548,
+        "Dosage": 49.193548387096776,
+        "Drug Route": 28.225806451612904,
+        "Total": 32.8434974283615
+      },
+      "psq_physician+rt_unknown": {
+        "Sex": 100.0,
+        "Weight": 100.0,
+        "Age": 100.0,
+        "Treatment Duration": 100.0,
+        "Drug Indication": 0.0,
+        "Dosage": 100.0,
+        "Drug Route": 0.0,
+        "Total": 41.1764705882353
+      },
+      "psq_pharmacist": {
+        "Sex": 3.8363892806770097,
+        "Weight": 60.02820874471086,
+        "Age": 10.296191819464035,
+        "Treatment Duration": 94.22631009429587,
+        "Drug Indication": 74.45122893801205,
+        "Dosage": 80.2055959189983,
+        "Drug Route": 64.19462049775854,
+        "Total": 45.99749699681474
+      },
+      "psq_pharmacist+rt_spontaneous": {
+        "Sex": 3.871522798967594,
+        "Weight": 59.62145110410095,
+        "Age": 10.23802695726986,
+        "Treatment Duration": 94.24112801013942,
+        "Drug Indication": 75.16634980988593,
+        "Dosage": 81.04008238276299,
+        "Drug Route": 65.21704689480354,
+        "Total": 46.23532890254406
+      },
+      "psq_pharmacist+rt_study": {
+        "Sex": 1.8518518518518519,
+        "Weight": 83.33333333333333,
+        "Age": 14.814814814814815,
+        "Treatment Duration": 93.15068493150685,
+        "Drug Indication": 48.97260273972603,
+        "Dosage": 46.917808219178085,
+        "Drug Route": 24.828767123287673,
+        "Total": 36.56455990694067
+      },
+      "psq_pharmacist+rt_other": {
+        "Sex": 0.0,
+        "Weight": 100.0,
+        "Age": 0.0,
+        "Treatment Duration": 100.0,
+        "Drug Indication": 2.7027027027027026,
+        "Dosage": 48.648648648648646,
+        "Drug Route": 0.0,
+        "Total": 30.03095975232198
+      },
+      "psq_pharmacist+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 100.0,
+        "Age": 0.0,
+        "Treatment Duration": 100.0,
+        "Drug Indication": 0.0,
+        "Dosage": 14.285714285714286,
+        "Drug Route": 0.0,
+        "Total": 20.0
+      },
+      "psq_ohp": {
+        "Sex": 4.755944931163955,
+        "Weight": 65.87400917813935,
+        "Age": 10.450563204005006,
+        "Treatment Duration": 93.21832568849254,
+        "Drug Indication": 58.209828036768336,
+        "Dosage": 59.797883810602876,
+        "Drug Route": 48.833171908408104,
+        "Total": 42.677277018344235
+      },
+      "psq_ohp+rt_spontaneous": {
+        "Sex": 5.682985279014036,
+        "Weight": 59.94522423827456,
+        "Age": 11.365970558028073,
+        "Treatment Duration": 92.24644781969623,
+        "Drug Indication": 64.76604605585497,
+        "Dosage": 62.94096031357178,
+        "Drug Route": 52.81418422341989,
+        "Total": 44.12614724365908
+      },
+      "psq_ohp+rt_study": {
+        "Sex": 0.7509386733416771,
+        "Weight": 72.21526908635795,
+        "Age": 6.570713391739675,
+        "Treatment Duration": 94.79640151515152,
+        "Drug Indication": 50.30776515151515,
+        "Dosage": 55.52556818181818,
+        "Drug Route": 44.39393939393939,
+        "Total": 41.14114605491377
+      },
+      "psq_ohp+rt_other": {
+        "Sex": 18.38235294117647,
+        "Weight": 91.91176470588235,
+        "Age": 22.794117647058822,
+        "Treatment Duration": 91.53094462540717,
+        "Drug Indication": 8.469055374592834,
+        "Dosage": 47.33984799131379,
+        "Drug Route": 10.749185667752442,
+        "Total": 29.329665851670743
+      },
+      "psq_ohp+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 100.0,
+        "Age": 66.66666666666667,
+        "Treatment Duration": 91.66666666666667,
+        "Drug Indication": 0.0,
+        "Dosage": 20.833333333333332,
+        "Drug Route": 0.0,
+        "Total": 24.65753424657534
+      },
+      "psq_lawyer": {
+        "Sex": 7.142857142857143,
+        "Weight": 92.85714285714286,
+        "Age": 78.57142857142857,
+        "Treatment Duration": 72.41379310344827,
+        "Drug Indication": 55.172413793103445,
+        "Dosage": 72.41379310344827,
+        "Drug Route": 60.3448275862069,
+        "Total": 41.52542372881356
+      },
+      "psq_lawyer+rt_spontaneous": {
+        "Sex": 7.142857142857143,
+        "Weight": 92.85714285714286,
+        "Age": 78.57142857142857,
+        "Treatment Duration": 72.41379310344827,
+        "Drug Indication": 55.172413793103445,
+        "Dosage": 72.41379310344827,
+        "Drug Route": 60.3448275862069,
+        "Total": 41.52542372881356
+      },
+      "psq_lawyer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "psq_lawyer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "psq_lawyer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "psq_consumer": {
+        "Sex": 5.826086956521739,
+        "Weight": 79.56521739130434,
+        "Age": 25.26086956521739,
+        "Treatment Duration": 94.6802306745286,
+        "Drug Indication": 47.18460441910192,
+        "Dosage": 61.37497570141904,
+        "Drug Route": 43.873517786561266,
+        "Total": 40.162592602868955
+      },
+      "psq_consumer+rt_spontaneous": {
+        "Sex": 7.67279644895371,
+        "Weight": 77.48890298034242,
+        "Age": 29.613189600507294,
+        "Treatment Duration": 94.45059677617817,
+        "Drug Indication": 48.65263935031377,
+        "Dosage": 67.14654854189737,
+        "Drug Route": 45.53955949304787,
+        "Total": 40.24542665606181
+      },
+      "psq_consumer+rt_study": {
+        "Sex": 0.7763975155279503,
+        "Weight": 85.55900621118012,
+        "Age": 15.527950310559007,
+        "Treatment Duration": 94.81481481481481,
+        "Drug Indication": 48.0319535221496,
+        "Dosage": 54.94553376906318,
+        "Drug Route": 44.284676833696444,
+        "Total": 40.764833431894345
+      },
+      "psq_consumer+rt_other": {
+        "Sex": 10.38961038961039,
+        "Weight": 72.72727272727273,
+        "Age": 16.883116883116884,
+        "Treatment Duration": 97.08029197080292,
+        "Drug Indication": 4.13625304136253,
+        "Dosage": 54.50121654501216,
+        "Drug Route": 4.13625304136253,
+        "Total": 29.339361969354435
+      },
+      "psq_consumer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 50.0,
+        "Age": 50.0,
+        "Treatment Duration": 90.0,
+        "Drug Indication": 40.0,
+        "Dosage": 80.0,
+        "Drug Route": 40.0,
+        "Total": 38.775510204081634
+      },
+      "serious": {
+        "Sex": 7.290364815806702,
+        "Weight": 72.93340474915193,
+        "Age": 21.192644170683806,
+        "Treatment Duration": 92.72583900628666,
+        "Drug Indication": 54.03858813997063,
+        "Dosage": 63.456293541876164,
+        "Drug Route": 47.8843079238076,
+        "Total": 41.977504635820594
+      },
+      "serious+rt_spontaneous": {
+        "Sex": 9.767274687752717,
+        "Weight": 71.48890286638512,
+        "Age": 23.90151855512625,
+        "Treatment Duration": 93.20553897773684,
+        "Drug Indication": 63.194950564486184,
+        "Dosage": 69.69376108689374,
+        "Drug Route": 54.175547640984036,
+        "Total": 43.27796588794435
+      },
+      "serious+rt_study": {
+        "Sex": 0.9813353857994997,
+        "Weight": 74.5045218395228,
+        "Age": 15.181835674427555,
+        "Treatment Duration": 92.14355147220219,
+        "Drug Indication": 44.76027719419272,
+        "Dosage": 56.705653632686335,
+        "Drug Route": 41.58069674829889,
+        "Total": 40.73486299636105
+      },
+      "serious+rt_other": {
+        "Sex": 18.29787234042553,
+        "Weight": 89.57446808510639,
+        "Age": 22.97872340425532,
+        "Treatment Duration": 94.06175771971496,
+        "Drug Indication": 11.163895486935868,
+        "Dosage": 50.475059382422806,
+        "Drug Route": 15.914489311163896,
+        "Total": 31.295898768500734
+      },
+      "serious+rt_unknown": {
+        "Sex": 14.285714285714286,
+        "Weight": 85.71428571428571,
+        "Age": 57.142857142857146,
+        "Treatment Duration": 92.85714285714286,
+        "Drug Indication": 9.523809523809524,
+        "Dosage": 35.714285714285715,
+        "Drug Route": 9.523809523809524,
+        "Total": 28.07017543859649
+      },
+      "serious+psq_physician": {
+        "Sex": 16.06860753780185,
+        "Weight": 85.35319341006544,
+        "Age": 37.2827804107425,
+        "Treatment Duration": 90.87469907142038,
+        "Drug Indication": 43.56299438266652,
+        "Dosage": 62.75363980282013,
+        "Drug Route": 44.227903244296684,
+        "Total": 37.97332917240188
+      },
+      "serious+psq_physician+rt_spontaneous": {
+        "Sex": 17.455919395465994,
+        "Weight": 87.58186397984886,
+        "Age": 39.722921914357684,
+        "Treatment Duration": 93.28641915392704,
+        "Drug Indication": 48.0546792849632,
+        "Dosage": 66.65048936342312,
+        "Drug Route": 44.80304133300979,
+        "Total": 38.54969769894677
+      },
+      "serious+psq_physician+rt_study": {
+        "Sex": 1.909307875894988,
+        "Weight": 63.9618138424821,
+        "Age": 14.319809069212411,
+        "Treatment Duration": 84.75191609519968,
+        "Drug Indication": 32.87615974183139,
+        "Dosage": 53.36829366680113,
+        "Drug Route": 43.20290439693425,
+        "Total": 36.346264533210544
+      },
+      "serious+psq_physician+rt_other": {
+        "Sex": 24.390243902439025,
+        "Weight": 87.8048780487805,
+        "Age": 34.146341463414636,
+        "Treatment Duration": 95.16129032258064,
+        "Drug Indication": 23.387096774193548,
+        "Dosage": 49.193548387096776,
+        "Drug Route": 28.225806451612904,
+        "Total": 32.8434974283615
+      },
+      "serious+psq_physician+rt_unknown": {
+        "Sex": 100.0,
+        "Weight": 100.0,
+        "Age": 100.0,
+        "Treatment Duration": 100.0,
+        "Drug Indication": 0.0,
+        "Dosage": 100.0,
+        "Drug Route": 0.0,
+        "Total": 41.1764705882353
+      },
+      "serious+psq_pharmacist": {
+        "Sex": 4.04587448231921,
+        "Weight": 57.534246575342465,
+        "Age": 10.67218859509398,
+        "Treatment Duration": 94.2252083687702,
+        "Drug Indication": 73.78805919374044,
+        "Dosage": 79.87753019220956,
+        "Drug Route": 63.35261098826331,
+        "Total": 45.90602600067474
+      },
+      "serious+psq_pharmacist+rt_spontaneous": {
+        "Sex": 4.084278768233387,
+        "Weight": 57.08265802269044,
+        "Age": 10.632090761750405,
+        "Treatment Duration": 94.25006543931595,
+        "Drug Indication": 74.50920513044237,
+        "Dosage": 80.79137946078004,
+        "Drug Route": 64.40101212808655,
+        "Total": 46.16109613954656
+      },
+      "serious+psq_pharmacist+rt_study": {
+        "Sex": 2.0,
+        "Weight": 82.0,
+        "Age": 14.0,
+        "Treatment Duration": 92.72727272727273,
+        "Drug Indication": 49.45454545454545,
+        "Dosage": 44.72727272727273,
+        "Drug Route": 24.727272727272727,
+        "Total": 36.20618556701031
+      },
+      "serious+psq_pharmacist+rt_other": {
+        "Sex": 0.0,
+        "Weight": 100.0,
+        "Age": 0.0,
+        "Treatment Duration": 100.0,
+        "Drug Indication": 2.7027027027027026,
+        "Dosage": 48.648648648648646,
+        "Drug Route": 0.0,
+        "Total": 30.03095975232198
+      },
+      "serious+psq_pharmacist+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 100.0,
+        "Age": 0.0,
+        "Treatment Duration": 100.0,
+        "Drug Indication": 0.0,
+        "Dosage": 14.285714285714286,
+        "Drug Route": 0.0,
+        "Total": 20.0
+      },
+      "serious+psq_ohp": {
+        "Sex": 5.0,
+        "Weight": 65.58035714285714,
+        "Age": 10.580357142857142,
+        "Treatment Duration": 93.14206009415138,
+        "Drug Indication": 58.30798736899204,
+        "Dosage": 60.30337666363161,
+        "Drug Route": 48.792111431837114,
+        "Total": 42.76394747524665
+      },
+      "serious+psq_ohp+rt_spontaneous": {
+        "Sex": 6.023651145602365,
+        "Weight": 59.79305247597931,
+        "Age": 11.529933481152993,
+        "Treatment Duration": 92.17280564263324,
+        "Drug Indication": 64.82823928944619,
+        "Dosage": 63.39472309299895,
+        "Drug Route": 52.68743469174504,
+        "Total": 44.227127932102206
+      },
+      "serious+psq_ohp+rt_study": {
+        "Sex": 0.7973421926910299,
+        "Weight": 71.29568106312293,
+        "Age": 6.644518272425249,
+        "Treatment Duration": 94.70541401273886,
+        "Drug Indication": 50.597133757961785,
+        "Dosage": 56.180334394904456,
+        "Drug Route": 44.571058917197455,
+        "Total": 41.25968803244738
+      },
+      "serious+psq_ohp+rt_other": {
+        "Sex": 18.42105263157895,
+        "Weight": 91.72932330827068,
+        "Age": 22.55639097744361,
+        "Treatment Duration": 91.2,
+        "Drug Indication": 8.8,
+        "Dosage": 47.885714285714286,
+        "Drug Route": 10.742857142857142,
+        "Total": 29.14626357249308
+      },
+      "serious+psq_ohp+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 100.0,
+        "Age": 66.66666666666667,
+        "Treatment Duration": 91.66666666666667,
+        "Drug Indication": 0.0,
+        "Dosage": 20.833333333333332,
+        "Drug Route": 0.0,
+        "Total": 24.65753424657534
+      },
+      "serious+psq_lawyer": {
+        "Sex": 7.142857142857143,
+        "Weight": 92.85714285714286,
+        "Age": 78.57142857142857,
+        "Treatment Duration": 72.41379310344827,
+        "Drug Indication": 55.172413793103445,
+        "Dosage": 72.41379310344827,
+        "Drug Route": 60.3448275862069,
+        "Total": 41.52542372881356
+      },
+      "serious+psq_lawyer+rt_spontaneous": {
+        "Sex": 7.142857142857143,
+        "Weight": 92.85714285714286,
+        "Age": 78.57142857142857,
+        "Treatment Duration": 72.41379310344827,
+        "Drug Indication": 55.172413793103445,
+        "Dosage": 72.41379310344827,
+        "Drug Route": 60.3448275862069,
+        "Total": 41.52542372881356
+      },
+      "serious+psq_lawyer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+psq_lawyer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+psq_lawyer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "serious+psq_consumer": {
+        "Sex": 5.811623246492986,
+        "Weight": 81.71342685370742,
+        "Age": 26.55310621242485,
+        "Treatment Duration": 94.60204005658551,
+        "Drug Indication": 45.48432730250912,
+        "Dosage": 60.39758767031494,
+        "Drug Route": 42.29022410840593,
+        "Total": 39.941153956559184
+      },
+      "serious+psq_consumer+rt_spontaneous": {
+        "Sex": 7.766990291262136,
+        "Weight": 80.58252427184466,
+        "Age": 31.964152352501866,
+        "Treatment Duration": 94.39266386049309,
+        "Drug Indication": 44.88875526157547,
+        "Dosage": 65.92002405291642,
+        "Drug Route": 42.99458809380637,
+        "Total": 39.767416918197554
+      },
+      "serious+psq_consumer+rt_study": {
+        "Sex": 0.6825938566552902,
+        "Weight": 85.32423208191126,
+        "Age": 15.017064846416382,
+        "Treatment Duration": 94.69356089992242,
+        "Drug Indication": 48.13033359193173,
+        "Dosage": 55.096974398758725,
+        "Drug Route": 43.42901474010861,
+        "Total": 40.77840729141007
+      },
+      "serious+psq_consumer+rt_other": {
+        "Sex": 11.594202898550725,
+        "Weight": 73.91304347826087,
+        "Age": 18.840579710144926,
+        "Treatment Duration": 97.22222222222223,
+        "Drug Indication": 5.246913580246914,
+        "Dosage": 51.851851851851855,
+        "Drug Route": 5.246913580246914,
+        "Total": 28.695922813569872
+      },
+      "serious+psq_consumer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 50.0,
+        "Age": 50.0,
+        "Treatment Duration": 90.0,
+        "Drug Indication": 40.0,
+        "Dosage": 80.0,
+        "Drug Route": 40.0,
+        "Total": 38.775510204081634
+      },
+      "unserious": {
+        "Sex": 2.73972602739726,
+        "Weight": 66.93648816936488,
+        "Age": 11.83063511830635,
+        "Treatment Duration": 93.75461027784608,
+        "Drug Indication": 59.347594459470535,
+        "Dosage": 67.73215310220473,
+        "Drug Route": 55.667568232112124,
+        "Total": 42.71831664614231
+      },
+      "unserious+rt_spontaneous": {
+        "Sex": 3.2958199356913185,
+        "Weight": 60.61093247588425,
+        "Age": 10.45016077170418,
+        "Treatment Duration": 94.28638608041382,
+        "Drug Indication": 73.2071478956031,
+        "Dosage": 72.71337879144133,
+        "Drug Route": 65.82412414766047,
+        "Total": 44.72136691736914
+      },
+      "unserious+rt_study": {
+        "Sex": 0.5813953488372093,
+        "Weight": 88.95348837209302,
+        "Age": 15.69767441860465,
+        "Treatment Duration": 92.36619718309859,
+        "Drug Indication": 28.535211267605632,
+        "Dosage": 56.309859154929576,
+        "Drug Route": 33.436619718309856,
+        "Total": 38.103251206502414
+      },
+      "unserious+rt_other": {
+        "Sex": 5.555555555555555,
+        "Weight": 83.33333333333333,
+        "Age": 33.333333333333336,
+        "Treatment Duration": 96.55172413793103,
+        "Drug Indication": 0.6896551724137931,
+        "Dosage": 55.172413793103445,
+        "Drug Route": 4.137931034482759,
+        "Total": 32.602118003025716
+      },
+      "unserious+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_physician": {
+        "Sex": 3.225806451612903,
+        "Weight": 42.4317617866005,
+        "Age": 11.166253101736972,
+        "Treatment Duration": 94.85190409026798,
+        "Drug Indication": 75.17630465444287,
+        "Dosage": 74.78843441466854,
+        "Drug Route": 71.05077574047955,
+        "Total": 45.289758692760785
+      },
+      "unserious+psq_physician+rt_spontaneous": {
+        "Sex": 3.1088082901554404,
+        "Weight": 40.932642487046635,
+        "Age": 10.880829015544041,
+        "Treatment Duration": 94.83992467043315,
+        "Drug Indication": 77.13747645951035,
+        "Dosage": 75.89453860640302,
+        "Drug Route": 72.50470809792844,
+        "Total": 45.47624828032694
+      },
+      "unserious+psq_physician+rt_study": {
+        "Sex": 5.882352941176471,
+        "Weight": 76.47058823529412,
+        "Age": 17.647058823529413,
+        "Treatment Duration": 95.02762430939227,
+        "Drug Indication": 46.408839779005525,
+        "Dosage": 58.56353591160221,
+        "Drug Route": 49.72375690607735,
+        "Total": 42.41099312929419
+      },
+      "unserious+psq_physician+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_physician+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_pharmacist": {
+        "Sex": 2.2167487684729066,
+        "Weight": 79.3103448275862,
+        "Age": 7.389162561576355,
+        "Treatment Duration": 94.23728813559322,
+        "Drug Indication": 81.05932203389831,
+        "Dosage": 83.47457627118644,
+        "Drug Route": 72.58474576271186,
+        "Total": 46.87583207597408
+      },
+      "unserious+psq_pharmacist+rt_spontaneous": {
+        "Sex": 2.2388059701492535,
+        "Weight": 79.1044776119403,
+        "Age": 7.213930348258707,
+        "Treatment Duration": 94.1530524505589,
+        "Drug Indication": 81.64230438521066,
+        "Dosage": 83.49097162510748,
+        "Drug Route": 73.25881341358556,
+        "Total": 46.94052011158103
+      },
+      "unserious+psq_pharmacist+rt_study": {
+        "Sex": 0.0,
+        "Weight": 100.0,
+        "Age": 25.0,
+        "Treatment Duration": 100.0,
+        "Drug Indication": 41.1764705882353,
+        "Dosage": 82.3529411764706,
+        "Drug Route": 26.470588235294116,
+        "Total": 42.20779220779221
+      },
+      "unserious+psq_pharmacist+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_pharmacist+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_ohp": {
+        "Sex": 1.2738853503184713,
+        "Weight": 70.06369426751593,
+        "Age": 8.598726114649681,
+        "Treatment Duration": 94.48742746615088,
+        "Drug Indication": 56.57640232108317,
+        "Dosage": 51.386202450032236,
+        "Drug Route": 49.516441005802704,
+        "Total": 41.25605961941972
+      },
+      "unserious+psq_ohp+rt_spontaneous": {
+        "Sex": 1.3953488372093024,
+        "Weight": 61.86046511627907,
+        "Age": 9.30232558139535,
+        "Treatment Duration": 93.35629921259843,
+        "Drug Indication": 63.82874015748032,
+        "Dosage": 56.10236220472441,
+        "Drug Route": 54.724409448818896,
+        "Total": 42.63097135946347
+      },
+      "unserious+psq_ohp+rt_study": {
+        "Sex": 0.0,
+        "Weight": 87.09677419354838,
+        "Age": 5.376344086021505,
+        "Treatment Duration": 96.58203125,
+        "Drug Indication": 44.62890625,
+        "Dosage": 42.67578125,
+        "Drug Route": 40.91796875,
+        "Total": 38.85258611141876
+      },
+      "unserious+psq_ohp+rt_other": {
+        "Sex": 16.666666666666668,
+        "Weight": 100.0,
+        "Age": 33.333333333333336,
+        "Treatment Duration": 97.82608695652173,
+        "Drug Indication": 2.1739130434782608,
+        "Dosage": 36.95652173913044,
+        "Drug Route": 10.869565217391305,
+        "Total": 33.41232227488152
+      },
+      "unserious+psq_ohp+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_lawyer": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_lawyer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_lawyer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_lawyer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_lawyer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "unserious+psq_consumer": {
+        "Sex": 5.921052631578948,
+        "Weight": 65.46052631578948,
+        "Age": 16.776315789473685,
+        "Treatment Duration": 95.2047952047952,
+        "Drug Indication": 58.591408591408594,
+        "Dosage": 67.93206793206794,
+        "Drug Route": 54.4955044955045,
+        "Total": 41.64355802047782
+      },
+      "unserious+psq_consumer+rt_spontaneous": {
+        "Sex": 7.142857142857143,
+        "Weight": 60.08403361344538,
+        "Age": 16.386554621848738,
+        "Treatment Duration": 94.71186440677967,
+        "Drug Indication": 65.62711864406779,
+        "Dosage": 72.67796610169492,
+        "Drug Route": 57.016949152542374,
+        "Total": 42.48314445560178
+      },
+      "unserious+psq_consumer+rt_study": {
+        "Sex": 1.7241379310344827,
+        "Weight": 87.93103448275862,
+        "Age": 20.689655172413794,
+        "Treatment Duration": 96.5909090909091,
+        "Drug Indication": 46.59090909090909,
+        "Dosage": 52.72727272727273,
+        "Drug Route": 56.81818181818182,
+        "Total": 40.57397328055418
+      },
+      "unserious+psq_consumer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 62.5,
+        "Age": 0.0,
+        "Treatment Duration": 96.55172413793103,
+        "Drug Indication": 0.0,
+        "Dosage": 64.36781609195403,
+        "Drug Route": 0.0,
+        "Total": 32.03125
+      },
+      "unserious+psq_consumer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male": {
+        "Sex": 0.0,
+        "Weight": 70.5976459833162,
+        "Age": 15.358244772026055,
+        "Treatment Duration": 92.6359312506756,
+        "Drug Indication": 55.21430115663171,
+        "Dosage": 62.09193600691817,
+        "Drug Route": 48.57042481893849,
+        "Total": 41.69192171407361
+      },
+      "male+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 68.07738814993954,
+        "Age": 16.013128346864743,
+        "Treatment Duration": 93.17048122065728,
+        "Drug Indication": 64.82785602503913,
+        "Dosage": 69.26349765258216,
+        "Drug Route": 55.5702269170579,
+        "Total": 43.33968766231883
+      },
+      "male+rt_study": {
+        "Sex": 0.0,
+        "Weight": 74.74302496328929,
+        "Age": 14.757709251101321,
+        "Treatment Duration": 91.88526371340762,
+        "Drug Indication": 44.29578120634527,
+        "Dosage": 53.313879489647036,
+        "Drug Route": 40.54574240213579,
+        "Total": 39.84728226206506
+      },
+      "male+rt_other": {
+        "Sex": 0.0,
+        "Weight": 84.68085106382979,
+        "Age": 5.1063829787234045,
+        "Treatment Duration": 95.21640091116173,
+        "Drug Indication": 8.883826879271071,
+        "Dosage": 51.0250569476082,
+        "Drug Route": 17.65375854214123,
+        "Total": 30.572272677535835
+      },
+      "male+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 66.66666666666667,
+        "Age": 100.0,
+        "Treatment Duration": 95.23809523809524,
+        "Drug Indication": 19.047619047619047,
+        "Dosage": 23.80952380952381,
+        "Drug Route": 19.047619047619047,
+        "Total": 27.692307692307693
+      },
+      "male+psq_physician": {
+        "Sex": 0.0,
+        "Weight": 78.73941674506115,
+        "Age": 25.823142050799625,
+        "Treatment Duration": 89.98470948012232,
+        "Drug Indication": 47.53440366972477,
+        "Dosage": 62.97782874617737,
+        "Drug Route": 48.843654434250766,
+        "Total": 38.40791085700951
+      },
+      "male+psq_physician+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 80.62966915688366,
+        "Age": 27.69477054429029,
+        "Treatment Duration": 93.16761749524586,
+        "Drug Indication": 53.748981255093724,
+        "Dosage": 66.76174952458571,
+        "Drug Route": 51.20891062211356,
+        "Total": 39.2122700034318
+      },
+      "male+psq_physician+rt_study": {
+        "Sex": 0.0,
+        "Weight": 63.04347826086956,
+        "Age": 12.173913043478262,
+        "Treatment Duration": 82.21784776902886,
+        "Drug Indication": 32.97244094488189,
+        "Dosage": 54.06824146981627,
+        "Drug Route": 43.37270341207349,
+        "Total": 36.29318817570122
+      },
+      "male+psq_physician+rt_other": {
+        "Sex": 0.0,
+        "Weight": 81.81818181818181,
+        "Age": 9.090909090909092,
+        "Treatment Duration": 94.44444444444444,
+        "Drug Indication": 22.22222222222222,
+        "Dosage": 50.0,
+        "Drug Route": 35.18518518518518,
+        "Total": 30.476190476190474
+      },
+      "male+psq_physician+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_pharmacist": {
+        "Sex": 0.0,
+        "Weight": 61.29568106312292,
+        "Age": 7.419712070874861,
+        "Treatment Duration": 94.31658403019314,
+        "Drug Indication": 75.37926441204766,
+        "Dosage": 81.28468881817508,
+        "Drug Route": 64.6784577813957,
+        "Total": 46.40955949757957
+      },
+      "male+psq_pharmacist+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 60.879368658399095,
+        "Age": 7.440811724915445,
+        "Treatment Duration": 94.33516315949984,
+        "Drug Indication": 76.21988411100945,
+        "Dosage": 82.34217749313815,
+        "Drug Route": 65.91186337297957,
+        "Total": 46.69710655615663
+      },
+      "male+psq_pharmacist+rt_study": {
+        "Sex": 0.0,
+        "Weight": 82.75862068965517,
+        "Age": 6.896551724137931,
+        "Treatment Duration": 93.05555555555556,
+        "Drug Indication": 52.22222222222222,
+        "Dosage": 46.111111111111114,
+        "Drug Route": 26.38888888888889,
+        "Total": 37.0264247055078
+      },
+      "male+psq_pharmacist+rt_other": {
+        "Sex": 0.0,
+        "Weight": 100.0,
+        "Age": 0.0,
+        "Treatment Duration": 100.0,
+        "Drug Indication": 2.7027027027027026,
+        "Dosage": 48.648648648648646,
+        "Drug Route": 0.0,
+        "Total": 30.03095975232198
+      },
+      "male+psq_pharmacist+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_ohp": {
+        "Sex": 0.0,
+        "Weight": 62.00527704485488,
+        "Age": 6.1125769569041335,
+        "Treatment Duration": 92.96819122906079,
+        "Drug Indication": 57.88443440617354,
+        "Dosage": 57.74515339732731,
+        "Drug Route": 47.39695087521174,
+        "Total": 42.0059574395028
+      },
+      "male+psq_ohp+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 55.500705218617775,
+        "Age": 6.064880112834979,
+        "Treatment Duration": 92.17970049916805,
+        "Drug Indication": 63.78060375564535,
+        "Dosage": 61.33230330401712,
+        "Drug Route": 51.69360589493701,
+        "Total": 43.65950633031631
+      },
+      "male+psq_ohp+rt_study": {
+        "Sex": 0.0,
+        "Weight": 70.27397260273973,
+        "Age": 6.438356164383562,
+        "Treatment Duration": 94.35283974566225,
+        "Drug Indication": 49.77907102058411,
+        "Dosage": 51.77282034702015,
+        "Drug Route": 41.51309408341416,
+        "Total": 39.81337095616445
+      },
+      "male+psq_ohp+rt_other": {
+        "Sex": 0.0,
+        "Weight": 87.09677419354838,
+        "Age": 3.225806451612903,
+        "Treatment Duration": 93.66515837104072,
+        "Drug Indication": 5.656108597285068,
+        "Dosage": 48.41628959276018,
+        "Drug Route": 9.049773755656108,
+        "Total": 28.310404127257094
+      },
+      "male+psq_ohp+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 100.0,
+        "Age": 100.0,
+        "Treatment Duration": 100.0,
+        "Drug Indication": 0.0,
+        "Dosage": 6.25,
+        "Drug Route": 0.0,
+        "Total": 22.602739726027398
+      },
+      "male+psq_lawyer": {
+        "Sex": 0.0,
+        "Weight": 100.0,
+        "Age": 80.0,
+        "Treatment Duration": 68.75,
+        "Drug Indication": 66.66666666666667,
+        "Dosage": 70.83333333333333,
+        "Drug Route": 68.75,
+        "Total": 45.22144522144522
+      },
+      "male+psq_lawyer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 100.0,
+        "Age": 80.0,
+        "Treatment Duration": 68.75,
+        "Drug Indication": 66.66666666666667,
+        "Dosage": 70.83333333333333,
+        "Drug Route": 68.75,
+        "Total": 45.22144522144522
+      },
+      "male+psq_lawyer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_lawyer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_lawyer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+psq_consumer": {
+        "Sex": 0.0,
+        "Weight": 80.40665434380776,
+        "Age": 21.99630314232902,
+        "Treatment Duration": 94.61331825250954,
+        "Drug Indication": 49.27187897638908,
+        "Dosage": 58.320373250388805,
+        "Drug Route": 44.40831330411424,
+        "Total": 39.72437501884744
+      },
+      "male+psq_consumer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 77.82485875706215,
+        "Age": 25.98870056497175,
+        "Treatment Duration": 93.96477043026277,
+        "Drug Indication": 50.360958706324,
+        "Dosage": 63.29771874097603,
+        "Drug Route": 44.12359226104534,
+        "Total": 39.127244981805376
+      },
+      "male+psq_consumer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 88.20058997050147,
+        "Age": 14.749262536873156,
+        "Treatment Duration": 95.19510774606873,
+        "Drug Indication": 50.40768782760629,
+        "Dosage": 53.34886429819453,
+        "Drug Route": 46.56377402446127,
+        "Total": 40.982210136618285
+      },
+      "male+psq_consumer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 58.8235294117647,
+        "Age": 8.823529411764707,
+        "Treatment Duration": 96.49122807017544,
+        "Drug Indication": 3.508771929824561,
+        "Dosage": 56.72514619883041,
+        "Drug Route": 5.847953216374269,
+        "Total": 28.85304659498208
+      },
+      "male+psq_consumer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 100.0,
+        "Treatment Duration": 80.0,
+        "Drug Indication": 80.0,
+        "Dosage": 80.0,
+        "Drug Route": 80.0,
+        "Total": 42.857142857142854
+      },
+      "male+serious": {
+        "Sex": 0.0,
+        "Weight": 70.73413934937057,
+        "Age": 15.804561884581828,
+        "Treatment Duration": 92.44907806811037,
+        "Drug Indication": 54.72809954817295,
+        "Dosage": 61.69851876763807,
+        "Drug Route": 48.03842723244966,
+        "Total": 41.58147901162406
+      },
+      "male+serious+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 68.69631609085704,
+        "Age": 16.816186295094482,
+        "Treatment Duration": 93.04758053646044,
+        "Drug Indication": 63.935840409758725,
+        "Dosage": 68.97964685267556,
+        "Drug Route": 54.68661544682572,
+        "Total": 43.21990282369566
+      },
+      "male+serious+rt_study": {
+        "Sex": 0.0,
+        "Weight": 73.66771159874608,
+        "Age": 14.69435736677116,
+        "Treatment Duration": 91.64201669624663,
+        "Drug Indication": 44.7939262472885,
+        "Dosage": 53.13547623742851,
+        "Drug Route": 40.7841977256294,
+        "Total": 39.83955010961949
+      },
+      "male+serious+rt_other": {
+        "Sex": 0.0,
+        "Weight": 84.71615720524018,
+        "Age": 3.930131004366812,
+        "Treatment Duration": 95.15938606847698,
+        "Drug Indication": 9.208972845336481,
+        "Dosage": 51.357733175914994,
+        "Drug Route": 18.181818181818183,
+        "Total": 30.632567613443477
+      },
+      "male+serious+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 66.66666666666667,
+        "Age": 100.0,
+        "Treatment Duration": 95.23809523809524,
+        "Drug Indication": 19.047619047619047,
+        "Dosage": 23.80952380952381,
+        "Drug Route": 19.047619047619047,
+        "Total": 27.692307692307693
+      },
+      "male+serious+psq_physician": {
+        "Sex": 0.0,
+        "Weight": 82.1025641025641,
+        "Age": 27.17948717948718,
+        "Treatment Duration": 89.17007404133054,
+        "Drug Indication": 42.96607359929274,
+        "Dosage": 60.94596087965521,
+        "Drug Route": 45.50779091612333,
+        "Total": 37.26512641480065
+      },
+      "male+serious+psq_physician+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 84.6063454759107,
+        "Age": 29.37720329024677,
+        "Treatment Duration": 92.70850674213418,
+        "Drug Indication": 48.32695188946229,
+        "Dosage": 64.77442983186283,
+        "Drug Route": 46.62893291160313,
+        "Total": 37.81677028434374
+      },
+      "male+serious+psq_physician+rt_study": {
+        "Sex": 0.0,
+        "Weight": 63.27433628318584,
+        "Age": 12.389380530973451,
+        "Treatment Duration": 81.9611780455154,
+        "Drug Indication": 32.56358768406961,
+        "Dosage": 53.4471218206158,
+        "Drug Route": 43.44042838018741,
+        "Total": 36.082196005860126
+      },
+      "male+serious+psq_physician+rt_other": {
+        "Sex": 0.0,
+        "Weight": 81.81818181818181,
+        "Age": 9.090909090909092,
+        "Treatment Duration": 94.44444444444444,
+        "Drug Indication": 22.22222222222222,
+        "Dosage": 50.0,
+        "Drug Route": 35.18518518518518,
+        "Total": 30.476190476190474
+      },
+      "male+serious+psq_physician+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_pharmacist": {
+        "Sex": 0.0,
+        "Weight": 58.95522388059702,
+        "Age": 7.835820895522388,
+        "Treatment Duration": 94.36254657378907,
+        "Drug Indication": 74.76915600194395,
+        "Dosage": 81.12749068524218,
+        "Drug Route": 64.08553377612182,
+        "Total": 46.37848816672554
+      },
+      "male+serious+psq_pharmacist+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 58.46544071020926,
+        "Age": 7.863031071655041,
+        "Treatment Duration": 94.39010116211018,
+        "Drug Indication": 75.68765153415266,
+        "Dosage": 82.29245046400803,
+        "Drug Route": 65.4293119304406,
+        "Total": 46.70052147323013
+      },
+      "male+serious+psq_pharmacist+rt_study": {
+        "Sex": 0.0,
+        "Weight": 82.14285714285714,
+        "Age": 7.142857142857143,
+        "Treatment Duration": 92.816091954023,
+        "Drug Indication": 50.86206896551724,
+        "Dosage": 44.54022988505747,
+        "Drug Route": 24.71264367816092,
+        "Total": 36.462450592885375
+      },
+      "male+serious+psq_pharmacist+rt_other": {
+        "Sex": 0.0,
+        "Weight": 100.0,
+        "Age": 0.0,
+        "Treatment Duration": 100.0,
+        "Drug Indication": 2.7027027027027026,
+        "Dosage": 48.648648648648646,
+        "Drug Route": 0.0,
+        "Total": 30.03095975232198
+      },
+      "male+serious+psq_pharmacist+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_ohp": {
+        "Sex": 0.0,
+        "Weight": 61.12925804946337,
+        "Age": 6.112925804946337,
+        "Treatment Duration": 92.8757911392405,
+        "Drug Indication": 58.164556962025316,
+        "Dosage": 58.350474683544306,
+        "Drug Route": 47.51977848101266,
+        "Total": 42.13707584177098
+      },
+      "male+serious+psq_ohp+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 54.865269461077844,
+        "Age": 5.9880239520958085,
+        "Treatment Duration": 92.10215621698875,
+        "Drug Indication": 64.08997700863729,
+        "Dosage": 61.82812402908097,
+        "Drug Route": 51.81756043000062,
+        "Total": 43.825301204819276
+      },
+      "male+serious+psq_ohp+rt_study": {
+        "Sex": 0.0,
+        "Weight": 68.57562408223201,
+        "Age": 6.607929515418502,
+        "Treatment Duration": 94.24905487455608,
+        "Drug Indication": 50.00572803299347,
+        "Dosage": 52.53751861610723,
+        "Drug Route": 41.63134379654027,
+        "Total": 39.89283974671213
+      },
+      "male+serious+psq_ohp+rt_other": {
+        "Sex": 0.0,
+        "Weight": 87.09677419354838,
+        "Age": 3.225806451612903,
+        "Treatment Duration": 93.66515837104072,
+        "Drug Indication": 5.656108597285068,
+        "Dosage": 48.41628959276018,
+        "Drug Route": 9.049773755656108,
+        "Total": 28.310404127257094
+      },
+      "male+serious+psq_ohp+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 100.0,
+        "Age": 100.0,
+        "Treatment Duration": 100.0,
+        "Drug Indication": 0.0,
+        "Dosage": 6.25,
+        "Drug Route": 0.0,
+        "Total": 22.602739726027398
+      },
+      "male+serious+psq_lawyer": {
+        "Sex": 0.0,
+        "Weight": 100.0,
+        "Age": 80.0,
+        "Treatment Duration": 68.75,
+        "Drug Indication": 66.66666666666667,
+        "Dosage": 70.83333333333333,
+        "Drug Route": 68.75,
+        "Total": 45.22144522144522
+      },
+      "male+serious+psq_lawyer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 100.0,
+        "Age": 80.0,
+        "Treatment Duration": 68.75,
+        "Drug Indication": 66.66666666666667,
+        "Dosage": 70.83333333333333,
+        "Drug Route": 68.75,
+        "Total": 45.22144522144522
+      },
+      "male+serious+psq_lawyer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_lawyer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_lawyer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+serious+psq_consumer": {
+        "Sex": 0.0,
+        "Weight": 82.01058201058201,
+        "Age": 22.962962962962962,
+        "Treatment Duration": 94.53024453024453,
+        "Drug Indication": 47.47425997425997,
+        "Dosage": 57.68983268983269,
+        "Drug Route": 43.29150579150579,
+        "Total": 39.53943640204008
+      },
+      "male+serious+psq_consumer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 80.81967213114754,
+        "Age": 28.0327868852459,
+        "Treatment Duration": 93.92378990731206,
+        "Drug Indication": 47.0648815653965,
+        "Dosage": 62.20391349124614,
+        "Drug Route": 42.63645726055613,
+        "Total": 38.77891227339029
+      },
+      "male+serious+psq_consumer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 87.12871287128714,
+        "Age": 13.861386138613861,
+        "Treatment Duration": 95.01903553299492,
+        "Drug Indication": 49.80964467005076,
+        "Dosage": 53.39467005076142,
+        "Drug Route": 45.526649746192895,
+        "Total": 40.85101814407902
+      },
+      "male+serious+psq_consumer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 58.064516129032256,
+        "Age": 9.67741935483871,
+        "Treatment Duration": 96.57534246575342,
+        "Drug Indication": 4.109589041095891,
+        "Dosage": 59.58904109589041,
+        "Drug Route": 6.8493150684931505,
+        "Total": 29.23289564616448
+      },
+      "male+serious+psq_consumer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 100.0,
+        "Treatment Duration": 80.0,
+        "Drug Indication": 80.0,
+        "Dosage": 80.0,
+        "Drug Route": 80.0,
+        "Total": 42.857142857142854
+      },
+      "male+unserious": {
+        "Sex": 0.0,
+        "Weight": 69.0934065934066,
+        "Age": 10.43956043956044,
+        "Treatment Duration": 94.91012635700302,
+        "Drug Indication": 61.13187399893219,
+        "Dosage": 66.88022779854066,
+        "Drug Route": 55.045381740523226,
+        "Total": 43.019959614787204
+      },
+      "male+unserious+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 62.18181818181818,
+        "Age": 8.363636363636363,
+        "Treatment Duration": 94.36990265719548,
+        "Drug Indication": 73.53328071560115,
+        "Dosage": 72.03367534859248,
+        "Drug Route": 64.19363325440673,
+        "Total": 44.50477968210872
+      },
+      "male+unserious+rt_study": {
+        "Sex": 0.0,
+        "Weight": 90.69767441860465,
+        "Age": 15.69767441860465,
+        "Treatment Duration": 96.02686066032457,
+        "Drug Indication": 35.814213766088415,
+        "Dosage": 56.351426972579745,
+        "Drug Route": 36.485730274202574,
+        "Total": 39.97727846503408
+      },
+      "male+unserious+rt_other": {
+        "Sex": 0.0,
+        "Weight": 83.33333333333333,
+        "Age": 50.0,
+        "Treatment Duration": 96.7741935483871,
+        "Drug Indication": 0.0,
+        "Dosage": 41.935483870967744,
+        "Drug Route": 3.225806451612903,
+        "Total": 28.807947019867548
+      },
+      "male+unserious+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_physician": {
+        "Sex": 0.0,
+        "Weight": 41.47727272727273,
+        "Age": 10.795454545454545,
+        "Treatment Duration": 95.19434628975264,
+        "Drug Indication": 76.74911660777386,
+        "Dosage": 75.97173144876325,
+        "Drug Route": 70.17667844522968,
+        "Total": 46.373217606943584
+      },
+      "male+unserious+psq_physician+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 41.27906976744186,
+        "Age": 11.046511627906977,
+        "Treatment Duration": 95.20295202952029,
+        "Drug Indication": 77.7859778597786,
+        "Dosage": 75.5719557195572,
+        "Drug Route": 71.5129151291513,
+        "Total": 46.35130771714562
+      },
+      "male+unserious+psq_physician+rt_study": {
+        "Sex": 0.0,
+        "Weight": 50.0,
+        "Age": 0.0,
+        "Treatment Duration": 95.0,
+        "Drug Indication": 53.333333333333336,
+        "Dosage": 85.0,
+        "Drug Route": 40.0,
+        "Total": 46.89922480620155
+      },
+      "male+unserious+psq_physician+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_physician+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_pharmacist": {
+        "Sex": 0.0,
+        "Weight": 80.3030303030303,
+        "Age": 4.040404040404041,
+        "Treatment Duration": 93.83033419023137,
+        "Drug Indication": 81.8337617823479,
+        "Dosage": 82.9477292202228,
+        "Drug Route": 70.95115681233933,
+        "Total": 46.72602986148588
+      },
+      "male+unserious+psq_pharmacist+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 80.20304568527919,
+        "Age": 4.060913705583756,
+        "Treatment Duration": 93.76623376623377,
+        "Drug Indication": 81.73160173160173,
+        "Dosage": 82.85714285714286,
+        "Drug Route": 70.9090909090909,
+        "Total": 46.663034595478074
+      },
+      "male+unserious+psq_pharmacist+rt_study": {
+        "Sex": 0.0,
+        "Weight": 100.0,
+        "Age": 0.0,
+        "Treatment Duration": 100.0,
+        "Drug Indication": 91.66666666666667,
+        "Dosage": 91.66666666666667,
+        "Drug Route": 75.0,
+        "Total": 53.333333333333336
+      },
+      "male+unserious+psq_pharmacist+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_pharmacist+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_ohp": {
+        "Sex": 0.0,
+        "Weight": 76.33587786259542,
+        "Age": 6.106870229007634,
+        "Treatment Duration": 94.78599221789884,
+        "Drug Indication": 52.37354085603113,
+        "Dosage": 45.83657587548638,
+        "Drug Route": 44.98054474708171,
+        "Total": 39.471158041713934
+      },
+      "male+unserious+psq_ohp+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 65.85365853658537,
+        "Age": 7.317073170731708,
+        "Treatment Duration": 93.87755102040816,
+        "Drug Indication": 57.006802721088434,
+        "Dosage": 50.476190476190474,
+        "Drug Route": 48.97959183673469,
+        "Total": 40.13297068600786
+      },
+      "male+unserious+psq_ohp+rt_study": {
+        "Sex": 0.0,
+        "Weight": 93.87755102040816,
+        "Age": 4.081632653061225,
+        "Treatment Duration": 96.0,
+        "Drug Indication": 46.18181818181818,
+        "Dosage": 39.63636363636363,
+        "Drug Route": 39.63636363636363,
+        "Total": 38.56641189836811
+      },
+      "male+unserious+psq_ohp+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_ohp+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_lawyer": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_lawyer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_lawyer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_lawyer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_lawyer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "male+unserious+psq_consumer": {
+        "Sex": 0.0,
+        "Weight": 69.34306569343066,
+        "Age": 15.328467153284672,
+        "Treatment Duration": 95.21586931155193,
+        "Drug Indication": 62.31038506417736,
+        "Dosage": 62.893815635939326,
+        "Drug Route": 52.50875145857643,
+        "Total": 41.05575472864384
+      },
+      "male+unserious+psq_consumer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 59.183673469387756,
+        "Age": 13.26530612244898,
+        "Treatment Duration": 94.18181818181819,
+        "Drug Indication": 67.81818181818181,
+        "Dosage": 69.0909090909091,
+        "Drug Route": 52.0,
+        "Total": 41.02612646724725
+      },
+      "male+unserious+psq_consumer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 97.22222222222223,
+        "Age": 22.22222222222222,
+        "Treatment Duration": 97.16312056737588,
+        "Drug Indication": 57.09219858156028,
+        "Dosage": 52.836879432624116,
+        "Drug Route": 58.156028368794324,
+        "Total": 42.4031007751938
+      },
+      "male+unserious+psq_consumer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 66.66666666666667,
+        "Age": 0.0,
+        "Treatment Duration": 96.0,
+        "Drug Indication": 0.0,
+        "Dosage": 40.0,
+        "Drug Route": 0.0,
+        "Total": 26.431718061674008
+      },
+      "male+unserious+psq_consumer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female": {
+        "Sex": 0.0,
+        "Weight": 70.5924424842055,
+        "Age": 15.675289069018953,
+        "Treatment Duration": 92.8662472202636,
+        "Drug Indication": 54.67402505830667,
+        "Dosage": 65.04989965829581,
+        "Drug Route": 48.972175516624176,
+        "Total": 42.37706334477862
+      },
+      "female+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 67.37536656891496,
+        "Age": 16.385630498533725,
+        "Treatment Duration": 93.2648461659416,
+        "Drug Indication": 65.66906022328214,
+        "Dosage": 70.36270244771738,
+        "Drug Route": 56.52287855757639,
+        "Total": 43.63655860574318
+      },
+      "female+rt_study": {
+        "Sex": 0.0,
+        "Weight": 75.68740955137481,
+        "Age": 14.652677279305355,
+        "Treatment Duration": 92.39774492320083,
+        "Drug Indication": 43.62595639417822,
+        "Dosage": 59.678996720934244,
+        "Drug Route": 41.546338376574816,
+        "Total": 41.234769177964644
+      },
+      "female+rt_other": {
+        "Sex": 0.0,
+        "Weight": 90.96385542168674,
+        "Age": 9.63855421686747,
+        "Treatment Duration": 94.27860696517413,
+        "Drug Indication": 11.940298507462687,
+        "Dosage": 45.646766169154226,
+        "Drug Route": 12.935323383084578,
+        "Total": 30.09084027252082
+      },
+      "female+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 100.0,
+        "Age": 0.0,
+        "Treatment Duration": 90.0,
+        "Drug Indication": 0.0,
+        "Dosage": 45.0,
+        "Drug Route": 0.0,
+        "Total": 27.272727272727273
+      },
+      "female+psq_physician": {
+        "Sex": 0.0,
+        "Weight": 79.07211296016138,
+        "Age": 26.27332324760464,
+        "Treatment Duration": 92.4554183813443,
+        "Drug Indication": 51.22313671696388,
+        "Dosage": 64.30041152263375,
+        "Drug Route": 49.21124828532236,
+        "Total": 38.97143377622935
+      },
+      "female+psq_physician+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 80.64153066966799,
+        "Age": 27.574563871693865,
+        "Treatment Duration": 93.42461631056274,
+        "Drug Indication": 56.90640987059886,
+        "Dosage": 68.01083358411074,
+        "Drug Route": 51.17363827866386,
+        "Total": 39.578664276109365
+      },
+      "female+psq_physician+rt_study": {
+        "Sex": 0.0,
+        "Weight": 64.46700507614213,
+        "Age": 14.720812182741117,
+        "Treatment Duration": 89.27352510970259,
+        "Drug Indication": 33.59336908824964,
+        "Dosage": 52.75475377864456,
+        "Drug Route": 43.34470989761092,
+        "Total": 36.83515758209119
+      },
+      "female+psq_physician+rt_other": {
+        "Sex": 0.0,
+        "Weight": 88.88888888888889,
+        "Age": 22.22222222222222,
+        "Treatment Duration": 94.11764705882354,
+        "Drug Indication": 19.607843137254903,
+        "Dosage": 45.09803921568628,
+        "Drug Route": 29.41176470588235,
+        "Total": 32.515337423312886
+      },
+      "female+psq_physician+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_pharmacist": {
+        "Sex": 0.0,
+        "Weight": 55.83281347473487,
+        "Age": 7.673112913287586,
+        "Treatment Duration": 94.06744205505815,
+        "Drug Indication": 74.5293280896996,
+        "Dosage": 79.2904359467827,
+        "Drug Route": 64.53853234038992,
+        "Total": 45.71363657018222
+      },
+      "female+psq_pharmacist+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 55.38656527249683,
+        "Age": 7.414448669201521,
+        "Treatment Duration": 94.08304203256884,
+        "Drug Indication": 75.18117486571745,
+        "Dosage": 79.93008781652314,
+        "Drug Route": 65.4019950549919,
+        "Total": 45.920728659496085
+      },
+      "female+psq_pharmacist+rt_study": {
+        "Sex": 0.0,
+        "Weight": 83.33333333333333,
+        "Age": 25.0,
+        "Treatment Duration": 93.02325581395348,
+        "Drug Indication": 41.395348837209305,
+        "Dosage": 46.51162790697674,
+        "Drug Route": 19.53488372093023,
+        "Total": 35.02066115702479
+      },
+      "female+psq_pharmacist+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_pharmacist+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 100.0,
+        "Age": 0.0,
+        "Treatment Duration": 100.0,
+        "Drug Indication": 0.0,
+        "Dosage": 14.285714285714286,
+        "Drug Route": 0.0,
+        "Total": 20.0
+      },
+      "female+psq_ohp": {
+        "Sex": 0.0,
+        "Weight": 66.62303664921465,
+        "Age": 6.849912739965096,
+        "Treatment Duration": 93.416189578955,
+        "Drug Indication": 59.12384955431553,
+        "Dosage": 61.41024711935648,
+        "Drug Route": 50.44930792086383,
+        "Total": 43.323861282786275
+      },
+      "female+psq_ohp+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 60.20942408376963,
+        "Age": 7.329842931937173,
+        "Treatment Duration": 92.18061674008811,
+        "Drug Indication": 66.79191500388701,
+        "Dosage": 64.22648354495983,
+        "Drug Route": 54.56076703809277,
+        "Total": 44.68384973546535
+      },
+      "female+psq_ohp+rt_study": {
+        "Sex": 0.0,
+        "Weight": 73.48130841121495,
+        "Age": 5.957943925233645,
+        "Treatment Duration": 95.11883465371838,
+        "Drug Indication": 50.728341426015845,
+        "Dosage": 58.36953743930488,
+        "Drug Route": 46.358292869920774,
+        "Total": 42.11935128326248
+      },
+      "female+psq_ohp+rt_other": {
+        "Sex": 0.0,
+        "Weight": 93.87755102040816,
+        "Age": 8.16326530612245,
+        "Treatment Duration": 91.56626506024097,
+        "Drug Indication": 12.53012048192771,
+        "Dosage": 42.89156626506024,
+        "Drug Route": 14.216867469879517,
+        "Total": 28.843407900999523
+      },
+      "female+psq_ohp+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 100.0,
+        "Age": 0.0,
+        "Treatment Duration": 75.0,
+        "Drug Indication": 0.0,
+        "Dosage": 50.0,
+        "Drug Route": 0.0,
+        "Total": 28.767123287671232
+      },
+      "female+psq_lawyer": {
+        "Sex": 0.0,
+        "Weight": 87.5,
+        "Age": 75.0,
+        "Treatment Duration": 87.5,
+        "Drug Indication": 0.0,
+        "Dosage": 75.0,
+        "Drug Route": 0.0,
+        "Total": 28.676470588235293
+      },
+      "female+psq_lawyer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 87.5,
+        "Age": 75.0,
+        "Treatment Duration": 87.5,
+        "Drug Indication": 0.0,
+        "Dosage": 75.0,
+        "Drug Route": 0.0,
+        "Total": 28.676470588235293
+      },
+      "female+psq_lawyer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_lawyer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_lawyer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+psq_consumer": {
+        "Sex": 0.0,
+        "Weight": 76.56826568265683,
+        "Age": 21.125461254612546,
+        "Treatment Duration": 94.62244000502575,
+        "Drug Indication": 46.350043975373794,
+        "Dosage": 63.60095489383088,
+        "Drug Route": 43.74921472546802,
+        "Total": 40.46821376041837
+      },
+      "female+psq_consumer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 74.06417112299465,
+        "Age": 24.197860962566846,
+        "Treatment Duration": 94.62540716612378,
+        "Drug Indication": 49.25546765937646,
+        "Dosage": 69.79990693345742,
+        "Drug Route": 47.51046998604002,
+        "Total": 41.02782371826053
+      },
+      "female+psq_consumer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 82.33333333333333,
+        "Age": 15.333333333333334,
+        "Treatment Duration": 94.39416058394161,
+        "Drug Indication": 45.57664233576642,
+        "Dosage": 56.64233576642336,
+        "Drug Route": 41.839416058394164,
+        "Total": 40.53488372093023
+      },
+      "female+psq_consumer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 80.0,
+        "Age": 5.714285714285714,
+        "Treatment Duration": 97.83549783549783,
+        "Drug Indication": 4.761904761904762,
+        "Dosage": 51.082251082251084,
+        "Drug Route": 3.0303030303030303,
+        "Total": 29.033749422098936
+      },
+      "female+psq_consumer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 100.0,
+        "Age": 0.0,
+        "Treatment Duration": 100.0,
+        "Drug Indication": 0.0,
+        "Dosage": 80.0,
+        "Drug Route": 0.0,
+        "Total": 34.69387755102041
+      },
+      "female+serious": {
+        "Sex": 0.0,
+        "Weight": 71.3567174056916,
+        "Age": 16.346790205162144,
+        "Treatment Duration": 92.88112428321003,
+        "Drug Indication": 54.34976379356449,
+        "Dosage": 64.74730368125502,
+        "Drug Route": 48.291588673975696,
+        "Total": 42.37477885663315
+      },
+      "female+serious+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 68.74869872996044,
+        "Age": 17.509889652300647,
+        "Treatment Duration": 93.14101991604895,
+        "Drug Indication": 64.57979816022149,
+        "Dosage": 70.00387008424876,
+        "Drug Route": 55.059390908279006,
+        "Total": 43.46716673879246
+      },
+      "female+serious+rt_study": {
+        "Sex": 0.0,
+        "Weight": 74.94217424826523,
+        "Age": 14.649190439475714,
+        "Treatment Duration": 92.59966072943172,
+        "Drug Indication": 44.823094632254936,
+        "Dosage": 59.85702168908276,
+        "Drug Route": 42.14528050405913,
+        "Total": 41.50819991511331
+      },
+      "female+serious+rt_other": {
+        "Sex": 0.0,
+        "Weight": 91.61290322580645,
+        "Age": 9.03225806451613,
+        "Treatment Duration": 93.77713458755427,
+        "Drug Indication": 13.748191027496382,
+        "Dosage": 43.41534008683068,
+        "Drug Route": 14.327062228654125,
+        "Total": 29.53921710241225
+      },
+      "female+serious+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 100.0,
+        "Age": 0.0,
+        "Treatment Duration": 90.0,
+        "Drug Indication": 0.0,
+        "Dosage": 45.0,
+        "Drug Route": 0.0,
+        "Total": 27.272727272727273
+      },
+      "female+serious+psq_physician": {
+        "Sex": 0.0,
+        "Weight": 83.83267382702091,
+        "Age": 28.5472018089316,
+        "Treatment Duration": 92.06952743074416,
+        "Drug Indication": 46.944595328625745,
+        "Dosage": 62.62900597501358,
+        "Drug Route": 44.89407930472569,
+        "Total": 38.08212954177969
+      },
+      "female+serious+psq_physician+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 86.22222222222223,
+        "Age": 30.22222222222222,
+        "Treatment Duration": 93.18097361575623,
+        "Drug Indication": 52.21107395020439,
+        "Dosage": 66.18357487922705,
+        "Drug Route": 45.85655890003716,
+        "Total": 38.57000576610578
+      },
+      "female+serious+psq_physician+rt_study": {
+        "Sex": 0.0,
+        "Weight": 63.24324324324324,
+        "Age": 14.594594594594595,
+        "Treatment Duration": 88.91765924391507,
+        "Drug Indication": 32.98808907301916,
+        "Dosage": 53.18487830139824,
+        "Drug Route": 42.620403935784566,
+        "Total": 36.60959504470286
+      },
+      "female+serious+psq_physician+rt_other": {
+        "Sex": 0.0,
+        "Weight": 88.88888888888889,
+        "Age": 22.22222222222222,
+        "Treatment Duration": 94.11764705882354,
+        "Drug Indication": 19.607843137254903,
+        "Dosage": 45.09803921568628,
+        "Drug Route": 29.41176470588235,
+        "Total": 32.515337423312886
+      },
+      "female+serious+psq_physician+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_pharmacist": {
+        "Sex": 0.0,
+        "Weight": 52.706552706552706,
+        "Age": 7.763532763532764,
+        "Treatment Duration": 94.00575299248399,
+        "Drug Indication": 73.84244223809965,
+        "Dosage": 78.77888095017167,
+        "Drug Route": 63.44066066623365,
+        "Total": 45.55598268117995
+      },
+      "female+serious+psq_pharmacist+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 52.24312590448625,
+        "Age": 7.525325615050651,
+        "Treatment Duration": 94.03422520563487,
+        "Drug Indication": 74.42564054079607,
+        "Dosage": 79.47433109577385,
+        "Drug Route": 64.24316914058807,
+        "Total": 45.76421373668267
+      },
+      "female+serious+psq_pharmacist+rt_study": {
+        "Sex": 0.0,
+        "Weight": 80.95238095238095,
+        "Age": 23.80952380952381,
+        "Treatment Duration": 92.2279792746114,
+        "Drug Indication": 44.55958549222798,
+        "Dosage": 43.005181347150256,
+        "Drug Route": 21.761658031088082,
+        "Total": 34.85285631852279
+      },
+      "female+serious+psq_pharmacist+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_pharmacist+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 100.0,
+        "Age": 0.0,
+        "Treatment Duration": 100.0,
+        "Drug Indication": 0.0,
+        "Dosage": 14.285714285714286,
+        "Drug Route": 0.0,
+        "Total": 20.0
+      },
+      "female+serious+psq_ohp": {
+        "Sex": 0.0,
+        "Weight": 66.77709417889257,
+        "Age": 6.6729768102224325,
+        "Treatment Duration": 93.35528864781092,
+        "Drug Indication": 59.12437039907013,
+        "Dosage": 61.871367686943046,
+        "Drug Route": 50.321580782642386,
+        "Total": 43.39303848831692
+      },
+      "female+serious+psq_ohp+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 60.3976801988401,
+        "Age": 7.125103562551781,
+        "Treatment Duration": 92.10842097832992,
+        "Drug Indication": 66.75372344180137,
+        "Dosage": 64.73494741300205,
+        "Drug Route": 54.30225171172443,
+        "Total": 44.76284028051756
+      },
+      "female+serious+psq_ohp+rt_study": {
+        "Sex": 0.0,
+        "Weight": 73.15270935960591,
+        "Age": 5.911330049261084,
+        "Treatment Duration": 95.02885042166001,
+        "Drug Indication": 51.06080781180648,
+        "Dosage": 58.8814913448735,
+        "Drug Route": 46.524633821571236,
+        "Total": 42.24555569240875
+      },
+      "female+serious+psq_ohp+rt_other": {
+        "Sex": 0.0,
+        "Weight": 93.54838709677419,
+        "Age": 7.526881720430108,
+        "Treatment Duration": 90.54054054054055,
+        "Drug Indication": 13.783783783783784,
+        "Dosage": 43.513513513513516,
+        "Drug Route": 14.594594594594595,
+        "Total": 28.31182512509876
+      },
+      "female+serious+psq_ohp+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 100.0,
+        "Age": 0.0,
+        "Treatment Duration": 75.0,
+        "Drug Indication": 0.0,
+        "Dosage": 50.0,
+        "Drug Route": 0.0,
+        "Total": 28.767123287671232
+      },
+      "female+serious+psq_lawyer": {
+        "Sex": 0.0,
+        "Weight": 87.5,
+        "Age": 75.0,
+        "Treatment Duration": 87.5,
+        "Drug Indication": 0.0,
+        "Dosage": 75.0,
+        "Drug Route": 0.0,
+        "Total": 28.676470588235293
+      },
+      "female+serious+psq_lawyer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 87.5,
+        "Age": 75.0,
+        "Treatment Duration": 87.5,
+        "Drug Indication": 0.0,
+        "Dosage": 75.0,
+        "Drug Route": 0.0,
+        "Total": 28.676470588235293
+      },
+      "female+serious+psq_lawyer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_lawyer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_lawyer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+serious+psq_consumer": {
+        "Sex": 0.0,
+        "Weight": 79.35828877005348,
+        "Age": 22.67379679144385,
+        "Treatment Duration": 94.54704086084048,
+        "Drug Indication": 44.554311473026026,
+        "Dosage": 62.28006398138723,
+        "Drug Route": 41.820561291260724,
+        "Total": 40.18382179060712
+      },
+      "female+serious+psq_consumer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 77.44,
+        "Age": 26.72,
+        "Treatment Duration": 94.54492415402567,
+        "Drug Indication": 44.71995332555426,
+        "Dosage": 68.43640606767795,
+        "Drug Route": 44.28238039673279,
+        "Total": 40.37641078398741
+      },
+      "female+serious+psq_consumer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 83.15412186379929,
+        "Age": 15.412186379928315,
+        "Treatment Duration": 94.35114503816794,
+        "Drug Indication": 46.412213740458014,
+        "Dosage": 56.82442748091603,
+        "Drug Route": 41.25190839694657,
+        "Total": 40.702169900038314
+      },
+      "female+serious+psq_consumer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 83.33333333333333,
+        "Age": 6.666666666666667,
+        "Treatment Duration": 98.22485207100591,
+        "Drug Indication": 6.508875739644971,
+        "Dosage": 42.603550295857985,
+        "Drug Route": 4.1420118343195265,
+        "Total": 27.25030826140567
+      },
+      "female+serious+psq_consumer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 100.0,
+        "Age": 0.0,
+        "Treatment Duration": 100.0,
+        "Drug Indication": 0.0,
+        "Dosage": 80.0,
+        "Drug Route": 0.0,
+        "Total": 34.69387755102041
+      },
+      "female+unserious": {
+        "Sex": 0.0,
+        "Weight": 63.669064748201436,
+        "Age": 9.59232613908873,
+        "Treatment Duration": 92.71059993783028,
+        "Drug Indication": 58.06652160397886,
+        "Dosage": 68.21572894000622,
+        "Drug Route": 56.09263288778365,
+        "Total": 42.40055613957747
+      },
+      "female+unserious+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 57.274119448698315,
+        "Age": 8.116385911179172,
+        "Treatment Duration": 94.17560761988176,
+        "Drug Indication": 73.68075322969126,
+        "Dosage": 73.00197065907598,
+        "Drug Route": 67.2870593387344,
+        "Total": 44.88246528187113
+      },
+      "female+unserious+rt_study": {
+        "Sex": 0.0,
+        "Weight": 87.05882352941177,
+        "Age": 14.705882352941176,
+        "Treatment Duration": 88.59749144811859,
+        "Drug Indication": 21.094640820980615,
+        "Dosage": 56.328392246294186,
+        "Drug Route": 30.273660205245154,
+        "Total": 36.184295077753504
+      },
+      "female+unserious+rt_other": {
+        "Sex": 0.0,
+        "Weight": 81.81818181818181,
+        "Age": 18.181818181818183,
+        "Treatment Duration": 97.34513274336283,
+        "Drug Indication": 0.8849557522123894,
+        "Dosage": 59.29203539823009,
+        "Drug Route": 4.424778761061947,
+        "Total": 33.898305084745765
+      },
+      "female+unserious+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_physician": {
+        "Sex": 0.0,
+        "Weight": 39.7196261682243,
+        "Age": 7.4766355140186915,
+        "Treatment Duration": 94.50867052023122,
+        "Drug Indication": 73.98843930635839,
+        "Dosage": 73.19364161849711,
+        "Drug Route": 72.1820809248555,
+        "Total": 44.09139867671949
+      },
+      "female+unserious+psq_physician+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 37.12871287128713,
+        "Age": 6.930693069306931,
+        "Treatment Duration": 94.4620253164557,
+        "Drug Indication": 76.89873417721519,
+        "Dosage": 75.79113924050633,
+        "Drug Route": 73.8132911392405,
+        "Total": 44.41743503772003
+      },
+      "female+unserious+psq_physician+rt_study": {
+        "Sex": 0.0,
+        "Weight": 83.33333333333333,
+        "Age": 16.666666666666668,
+        "Treatment Duration": 95.0,
+        "Drug Indication": 43.333333333333336,
+        "Dosage": 45.833333333333336,
+        "Drug Route": 55.0,
+        "Total": 40.449438202247194
+      },
+      "female+unserious+psq_physician+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_physician+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_pharmacist": {
+        "Sex": 0.0,
+        "Weight": 77.8894472361809,
+        "Age": 7.035175879396985,
+        "Treatment Duration": 94.63373083475298,
+        "Drug Indication": 80.83475298126065,
+        "Dosage": 83.98637137989779,
+        "Drug Route": 74.61669505962521,
+        "Total": 47.10721631047125
+      },
+      "female+unserious+psq_pharmacist+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 77.55102040816327,
+        "Age": 6.63265306122449,
+        "Treatment Duration": 94.53125,
+        "Drug Indication": 82.11805555555556,
+        "Dosage": 84.11458333333333,
+        "Drug Route": 76.04166666666667,
+        "Total": 47.30418943533698
+      },
+      "female+unserious+psq_pharmacist+rt_study": {
+        "Sex": 0.0,
+        "Weight": 100.0,
+        "Age": 33.333333333333336,
+        "Treatment Duration": 100.0,
+        "Drug Indication": 13.636363636363637,
+        "Dosage": 77.27272727272727,
+        "Drug Route": 0.0,
+        "Total": 36.45320197044335
+      },
+      "female+unserious+psq_pharmacist+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_pharmacist+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_ohp": {
+        "Sex": 0.0,
+        "Weight": 64.80446927374301,
+        "Age": 8.938547486033519,
+        "Treatment Duration": 94.29530201342281,
+        "Drug Indication": 59.116331096196866,
+        "Dosage": 54.753914988814316,
+        "Drug Route": 52.293064876957494,
+        "Total": 42.34370091109017
+      },
+      "female+unserious+psq_ohp+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 58.46153846153846,
+        "Age": 9.23076923076923,
+        "Treatment Duration": 92.98660362490149,
+        "Drug Indication": 67.21828211189913,
+        "Dosage": 58.550039401103234,
+        "Drug Route": 57.4468085106383,
+        "Total": 43.81734675852323
+      },
+      "female+unserious+psq_ohp+rt_study": {
+        "Sex": 0.0,
+        "Weight": 79.54545454545455,
+        "Age": 6.818181818181818,
+        "Treatment Duration": 97.25738396624473,
+        "Drug Indication": 42.82700421940928,
+        "Dosage": 46.20253164556962,
+        "Drug Route": 42.40506329113924,
+        "Total": 39.183381088825215
+      },
+      "female+unserious+psq_ohp+rt_other": {
+        "Sex": 0.0,
+        "Weight": 100.0,
+        "Age": 20.0,
+        "Treatment Duration": 100.0,
+        "Drug Indication": 2.2222222222222223,
+        "Dosage": 37.77777777777778,
+        "Drug Route": 11.11111111111111,
+        "Total": 33.82716049382716
+      },
+      "female+unserious+psq_ohp+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_lawyer": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_lawyer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_lawyer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_lawyer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_lawyer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      },
+      "female+unserious+psq_consumer": {
+        "Sex": 0.0,
+        "Weight": 59.060402684563755,
+        "Age": 11.409395973154362,
+        "Treatment Duration": 95.10166358595194,
+        "Drug Indication": 57.7634011090573,
+        "Dosage": 71.99630314232903,
+        "Drug Route": 56.00739371534196,
+        "Total": 42.272681804541364
+      },
+      "female+unserious+psq_consumer+rt_spontaneous": {
+        "Sex": 0.0,
+        "Weight": 56.91056910569106,
+        "Age": 11.382113821138212,
+        "Treatment Duration": 94.94252873563218,
+        "Drug Indication": 67.1264367816092,
+        "Dosage": 75.17241379310344,
+        "Drug Route": 60.229885057471265,
+        "Total": 43.69654146522871
+      },
+      "female+unserious+psq_consumer+rt_study": {
+        "Sex": 0.0,
+        "Weight": 71.42857142857143,
+        "Age": 14.285714285714286,
+        "Treatment Duration": 95.33333333333333,
+        "Drug Indication": 27.333333333333332,
+        "Dosage": 52.666666666666664,
+        "Drug Route": 54.666666666666664,
+        "Total": 37.077033837293015
+      },
+      "female+unserious+psq_consumer+rt_other": {
+        "Sex": 0.0,
+        "Weight": 60.0,
+        "Age": 0.0,
+        "Treatment Duration": 96.7741935483871,
+        "Drug Indication": 0.0,
+        "Dosage": 74.19354838709677,
+        "Drug Route": 0.0,
+        "Total": 34.380776340110906
+      },
+      "female+unserious+psq_consumer+rt_unknown": {
+        "Sex": 0.0,
+        "Weight": 0.0,
+        "Age": 0.0,
+        "Treatment Duration": 0.0,
+        "Drug Indication": 0.0,
+        "Dosage": 0.0,
+        "Drug Route": 0.0,
+        "Total": 0.0
+      }
+    }
+  }
+}
